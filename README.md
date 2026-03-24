@@ -2,26 +2,19 @@
 
 A professional SMS spam detector built with Streamlit.  
 
-💻 **Live Demo:** [Click here to try the app online](# SMS Spam Detector
-
-A professional SMS spam detector built with Streamlit.  
-
-💻 **Live Demo:** [Click here to try the app online](https://sms-spam-detector.streamlit.app)
+💻 **Live Demo:** [Click here to try the app online](https://sms-spam-detector-8vutmocjqwkoeu9xkocejv.streamlit.app/)
 
 ---
 
-### How to Run Locally
+## How It Works
 
-1. Clone the repository  
-2. Create a virtual environment  
-3. Install dependencies: `pip install -r requirements.txt`  
-4. Run: `streamlit run app.py`)
+This app uses a machine learning model to classify SMS messages as **Spam** or **Not Spam**.  
+- Enter any SMS text in the input box  
+- Click the **Check SMS** button  
+- The app will predict whether the message is Spam or Not Spam  
 
 ---
 
-### How to Run Locally
+## Example Messages
 
-1. Clone the repository  
-2. Create a virtual environment  
-3. Install dependencies: `pip install -r requirements.txt`  
-4. Run: `streamlit run app.py`
+**Spam Example:**  
